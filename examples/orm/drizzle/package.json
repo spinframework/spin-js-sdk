@@ -19,9 +19,9 @@
     },
     "dependencies": {
         "@spinframework/build-tools": "^2.1.0",
-        "@spinframework/wasi-http-proxy": "^2.0.0",
         "@spinframework/spin-sqlite": "1.0.0",
-        "itty-router": "^5.0.24",
-        "drizzle-orm": "^0.31.2"
+        "@spinframework/wasi-http-proxy": "^2.0.0",
+        "drizzle-orm": "^0.45.4",
+        "itty-router": "^5.0.24"
     }
 }
