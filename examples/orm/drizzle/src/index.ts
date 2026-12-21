@@ -1,5 +1,6 @@
 // https://itty.dev/itty-router/routers/autorouter
-import { Sqlite, ParameterValue } from '@spinframework/spin-sqlite';
+import * as Sqlite from '@spinframework/spin-sqlite';
+import type { ParameterValue } from '@spinframework/spin-sqlite';
 import { AutoRouter } from 'itty-router';
 import { eq } from 'drizzle-orm';
 import {

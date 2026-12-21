@@ -12,6 +12,7 @@ import {
   terminalStdin,
   terminalStdout,
 } from '@bytecodealliance/preview2-shim/cli';
+import { monotonicClock, wallClock } from '@bytecodealliance/preview2-shim/clocks';
 import { createFilesystem } from '@bytecodealliance/preview2-shim/filesystem';
 import { error, streams } from '@bytecodealliance/preview2-shim/io';
 import { random } from '@bytecodealliance/preview2-shim/random';
@@ -56,6 +57,8 @@ function instantiateWitTools(witPaths: string[]): {
     'wasi:cli/terminal-stderr': terminalStderr,
     'wasi:cli/terminal-stdin': terminalStdin,
     'wasi:cli/terminal-stdout': terminalStdout,
+    'wasi:clocks/monotonic-clock': monotonicClock,
+    'wasi:clocks/wall-clock': wallClock,
     'wasi:filesystem/preopens': filesystem.preopens,
     'wasi:filesystem/types': filesystem.types,
     'wasi:io/error': error,
